@@ -1,0 +1,6 @@
+{
+  "name": "Glad2Glow AI Skincare & Makeup Advisor",
+  "description": "Aplikasi Glad2Glow MVP dengan filter rekomendasi AI, 14-hari rutinitas skincare, scan tone/tipe kulit, katalog produk dengan integrasi link Shopee, manajemen admin, dan chatbot asisten kecantikan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
